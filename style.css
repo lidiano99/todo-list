@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+   background:url(./img/spce.jpg) no-repeat center center fixed;
+    background-size: cover;
+overflow: hidden;
+
+
+
+}
+
+.container {
+    background-color: #d1d1d1;
+    width: 500px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 100px auto 0;
+}
+.input-task {
+    border: none;
+    padding: 0;
+    width: 300px;
+    height: 40px;
+    padding-left: 10px;
+    border-radius: 5px;
+     
+}
+.input-task:placeholder-shown {
+    outline: 0px solid #fc3706;
+    outline-offset: 0;
+}
+.button-add-task {
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    background-color:blueviolet;
+    color: white;
+    font-size: 17px;
+    padding: 0 15px;
+    float: right;
+    cursor: pointer;
+    font-weight: 700;
+
+}
+.button-add-task:hover {
+    background-color: #00000000;
+    color:blueviolet;
+
+    transform: scale(1.2);
+    transition: background-color 0.5s ease, color 0.5s ease, transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    border: #ae06fc 2px solid;
+}
+.button-add-task:active {
+   opacity: 0.6;
+}
+
+.list-tasks {
+    width: 100%;
+    list-style: none;
+margin-top: 30px;
+
+}
+.task {
+    background-color: white;
+    box-shadow: 1px 4px 10px rgba(0, 0, 0, 0.2);
+    height: 50px;
+    display: flex;
+align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+
+    
+}
+.task:hover  img {
+    opacity: 1;
+    cursor: pointer;
+}
+    
+
+img {
+    height: 20px;
+    transition: opacity 0.5s ease-in-out;
+    opacity: 0;
+}
+ .done {
+    text-decoration: line-through;
+   background-color: rgba(132, 87, 216, 0.952);
+    font-style: italic; 
+    color: white;}
+#custom-alert {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+.alert-box {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #8a2be2;
+    text-align: center;
+}
+.alert-box button {
+    margin-top: 15px;
+    padding: 8px 20px;
+    background: #8a2be2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
